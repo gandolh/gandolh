@@ -27,16 +27,20 @@ I write TypeScript web apps for myself and a few people around me.
 |---|---|---|
 | [game-engine](https://github.com/gandolh/game-engine) | A deterministic TypeScript game engine and the four browser games built on it. Any run replays exactly from its seed. | Three games online, MateQuest local only |
 | [ImbatranimOS](https://github.com/gandolh/ImbatranimOS) | Alpine Linux in a Docker container, used through a Windows 7-style desktop in any browser. The name is Romanian for "we're getting old". | v1, in daily use |
+| [imbatranim-office](https://github.com/gandolh/imbatranim-office) | Docs, Sheets, Slides, PDF and CAD for ImbatranimOS. They install from its Marketplace and open in its windows. | Built, runs inside the OS only |
 | [atrium](https://github.com/gandolh/atrium) | A library for one household's books, music and video, with notebooks and LaTeX documents in the same place. | Deployed, sign-in only |
 | [3D-sandbox](https://github.com/gandolh/3D-sandbox) | Solstice, a browser editor and path tracer that shows a house and its plot under the real sun. | Runs locally only |
 | [ward-auth](https://github.com/gandolh/ward-auth) | Ward, the sign-in service for the other apps. You get one account, and a grant per app decides what you can open. | In production |
 | [public-resource-map](https://github.com/gandolh/public-resource-map) | A map of parks, libraries, clinics and museums in Timișoara and București that shows what is on at each. | Proof of concept, events are synthetic |
-| [sports-app](https://github.com/gandolh/sports-app) | A calisthenics trainer for beginners at home with no equipment. It picks today's session for you. | Deployed, sign-in does not finish yet |
+| [ro-housing](https://github.com/gandolh/ro-housing) | A house-hunting tool for a flat in Timișoara. It pulls listings from nine sites into one table and keeps a shortlist. | Runs locally only |
+| [sports-app](https://github.com/gandolh/sports-app) | A calisthenics trainer for beginners at home with no equipment. It picks today's session for you. | Deployed, opens offline after sign-in |
 | [newspapper](https://github.com/gandolh/newspapper) | Write Instagram news posts in a small markup language, preview the 1080×1080 slides as you type and export them as JPEGs. | Deployed, one user |
+| [shelfmark](https://github.com/gandolh/shelfmark) | A catalog of the paper books at home. Scan a barcode with your phone and the book lands in a table you can sort and export. | Deployed, one user |
+| [almanac](https://github.com/gandolh/almanac) | A self-hosted calendar that works like Google Calendar, with private calendars for each user. | Built, not deployed |
 | [Satchel](https://github.com/gandolh/Satchel) | A small messenger for a few friends, with an ideas inbox that Claude Code reads from the command line. | Built, not deployed |
 | [just-a-bot](https://github.com/gandolh/just-a-bot) | A Discord bot for one server, with a play-money casino, party games, a text RPG and a quote book. | Running, no public invite |
 | [presentation-sites](https://github.com/gandolh/presentation-sites) | Static Astro sites for small businesses in Gorj, plus Churchix, a platform for parish sites. | Six sites live |
-| [postern](https://github.com/gandolh/postern) | Gmail-style webmail that talks JMAP to a Stalwart mail server. | Plan only, nothing built yet |
+| [postern](https://github.com/gandolh/postern) | Gmail-style webmail that talks JMAP to a Stalwart mail server. | Built, not deployed |
 
 ## How I work
 
@@ -44,7 +48,7 @@ Every project in that table has a `corpus/` folder, a wiki the model maintains. 
 
 The skills that run this are in [my-personal-skills](https://github.com/gandolh/my-personal-skills). [the-board](https://github.com/gandolh/the-board) shows where each brief stands across all the projects. Satchel's ideas inbox is how I hand Claude Code a thought from my phone.
 
-Most of the apps are a Fastify API on SQLite with a React client. Ward handles sign-in for four of them so far.
+Most of the apps are a Fastify API on SQLite with a React client. Seven of them offer "Sign in with Ward", most as a second way in next to their own accounts.
 
 ## Older work
 
