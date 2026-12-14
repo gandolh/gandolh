@@ -5,6 +5,12 @@ Every card shows made-up demo data from a local copy, never a real account or li
 Re-make a card when the app's main screen changes. The crops and composites are in the script
 described at the bottom.
 
+## Paused
+
+Six projects were archived on 2026-12-14 and are off the profile until they resume: hackathons,
+mini-projects, public-resource-map, SocialEvents, sports-app and ro-housing. Their cards stay in
+this folder so they can go back on unchanged.
+
 ## Retaken on 2026-11-17
 
 These apps were redesigned on 2026-11-13 and their own repos still had older pictures, so the

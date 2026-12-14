@@ -37,9 +37,9 @@ I write TypeScript web apps for myself and a few people around me.
 <td width="33%" valign="top"><a href="https://github.com/gandolh/Satchel"><img src="images/satchel.webp" alt="Satchel's chat list with Claude's Ideas inbox at the top, and a group chat called Weekend hike open beside it"></a><br><b><a href="https://github.com/gandolh/Satchel">Satchel</a></b><br>A small messenger for a few friends, with an ideas inbox that Claude Code reads from the command line.<br><sub>Built, not deployed</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/gandolh/sports-app"><img src="images/sports-app.webp" alt="Three phone screens of the trainer: today's push day with the first exercise, the month's plan as a calendar, and progress with a push target chart"></a><br><b><a href="https://github.com/gandolh/sports-app">sports-app</a></b><br>A calisthenics trainer for beginners at home with no equipment. It picks today's session for you.<br><sub>Deployed, opens offline after sign-in</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/gandolh/newspapper"><img src="images/newspapper.webp" alt="The newspapper editor: the post's markup on the left, a 1080 by 1080 slide preview in the middle and the post's settings on the right"></a><br><b><a href="https://github.com/gandolh/newspapper">newspapper</a></b><br>Write Instagram news posts in a small markup language, preview the slides as you type and export them as JPEGs.<br><sub>Deployed, one user</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/gandolh/ro-housing"><img src="images/ro-housing.webp" alt="ro-housing's Listings tab: a table of flats in Timișoara with their source, rooms, area, price and price per square metre"></a><br><b><a href="https://github.com/gandolh/ro-housing">ro-housing</a></b><br>A house-hunting tool for a flat in Timișoara. It pulls listings from nine sites into one table and keeps a shortlist.<br><sub>Deployed, sign-in only</sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -48,13 +48,8 @@ I write TypeScript web apps for myself and a few people around me.
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/gandolh/presentation-sites"><img src="images/presentation-sites.webp" alt="Four website home pages in a grid: a nail salon, a BMW garage, a towing firm and an Orthodox parish, all in Romanian"></a><br><b><a href="https://github.com/gandolh/presentation-sites">presentation-sites</a></b><br>Static Astro sites for small businesses in Gorj, plus Churchix, a platform for parish sites.<br><sub>Six sites live</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/gandolh/public-resource-map"><img src="images/public-resource-map.webp" alt="CivicMap's What's on page for Timișoara: filter chips for parks, libraries, museums and clinics above a dated list of exhibitions, workshops and concerts"></a><br><b><a href="https://github.com/gandolh/public-resource-map">public-resource-map</a></b><br>A map of parks, libraries, clinics and museums in Timișoara and București that shows what is on at each.<br><sub>Proof of concept, events are synthetic</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/gandolh/SocialEvents"><img src="images/socialevents.webp" alt="SocialEvents' calendar for November 2026, with tonight's Pub Quiz Night on top with Join and Can't make it buttons, and coloured event chips below"></a><br><b><a href="https://github.com/gandolh/SocialEvents">SocialEvents</a></b><br>A planner for a company's social events: invite people or whole departments, with the weather at each place.<br><sub>Runs locally only</sub></td>
-</tr>
-<tr>
 <td width="33%" valign="top"><a href="https://github.com/gandolh/comercial-website"><img src="images/piataro.webp" alt="PiațăRo's listings page: filters for licence, file format and date above cards for digital files such as an SVG icon pack for 49 RON"></a><br><b><a href="https://github.com/gandolh/comercial-website">PiațăRo</a></b> (comercial-website)<br>A Romanian marketplace for digital files priced in lei, with e-Factura invoices. Payments are simulated.<br><sub>Demo deploy written, not run yet</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/gandolh/just-a-bot"><img src="images/just-a-bot.webp" alt="An image card the bot renders, reading Game night on Friday, Mafia lobby opens at 8 pm"></a><br><b><a href="https://github.com/gandolh/just-a-bot">just-a-bot</a></b><br>A Discord bot for one server, with a play-money casino, party games, a text RPG and a quote book.<br><sub>Running, no public invite</sub></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -75,14 +70,5 @@ Most of the apps are a Fastify API on SQLite with a React client. Three small se
 Satchel's ideas inbox is how I hand Claude Code a thought from my phone.
 
 ## Older work
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/hackathons"><img src="images/hackathons.webp" alt="Nutrisha's home page in the dark theme: today's breakfast, lunch and dinner beside charts of the week's calories and macros"></a><br><b><a href="https://github.com/gandolh/hackathons">hackathons</a></b><br>Nutrisha, an AI meal planner my team built at ITFest, next to an API uptime monitor and a WhatsApp chat analyser.</td>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/mini-projects"><img src="images/mini-projects.webp" alt="A GitLab-style diff viewer comparing two branches of a demo repo, with changed files on the left and a side-by-side diff"></a><br><b><a href="https://github.com/gandolh/mini-projects">mini-projects</a></b><br>Five small tools, among them a diff viewer for local repos, a desktop password manager and a TSP solver using A* with an MST heuristic.</td>
-</tr>
-</table>
-
-Both merge several earlier repos into one and keep their commit history.
 
 [GenerativeArt](https://github.com/gandolh/GenerativeArt) is p5.js sketches. [Studying](https://github.com/gandolh/Studying) is where I try languages and tools, and it has Assembly, Common Lisp, Rust, Go and a Linux device driver in it. [Bibliotech](https://github.com/gandolh/Bibliotech) is a REST API for a library that I wrote as homework in three days. Two archived projects from 2019 and 2020 go back furthest: [runner](https://github.com/gandolh/runner), a Java game in Greenfoot, and [Razboaie-interne-externe](https://github.com/gandolh/Razboaie-interne-externe), a Romanian website about wars.
