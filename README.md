@@ -1,21 +1,19 @@
 # Hi, I'm gandolh
 
-I build software for myself and a few people around me: four browser games, a Linux desktop in a browser tab, and the small apps my household runs on.
+I build software for myself and a few people around me: a Linux desktop in a browser tab, four browser games, a Minecraft launcher, and the small apps my household runs on.
 
-<p align="center">
-  <a href="https://gandolh.ro/games/"><img src="images/game-engine.gif" width="100%" alt="Four games playing in a grid: pixel-art islands full of farmers, a village with a harbour seen from above, a 3D village where people walk between their houses, and a knight facing a green dragon"></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/ImbatranimOS"><img src="images/imbatranimos.webp" alt="A desktop in a browser tab: Firefox shows a page about a community garden, and a Terminal beside it lists the files and finds Firefox among the processes"></a><br><b><a href="https://github.com/gandolh/ImbatranimOS">ImbatranimOS</a></b><br>A small Linux computer whose screen is a browser tab. It has windows, a Start menu and a real shell, and it installs Linux programs such as Firefox. The name is Romanian for &quot;we&#39;re getting old&quot;.<br><sub>Run your own with Docker</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/orangery"><img src="images/orangery.webp" alt="Three phone screens of Orangery: today&#39;s bottles under a potted plant, the shelf of plants, and today at night"></a><br><b><a href="https://github.com/gandolh/orangery">Orangery</a></b><br>A water tracker. Tap a box for each bottle, and a pixel-art plant grows on the days you finish all four.<br><sub>Live, needs an account</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gandolh.ro/farm-valley/"><img src="images/farm-valley.gif" alt="Farm Valley: pixel-art islands joined by wooden bridges, with a panel on the right that follows the gold and crops of three farmers"></a><br><b><a href="https://github.com/gandolh/game-engine">Farm Valley</a></b><br>Farm against 20 computer players on an archipelago, or only watch them think. The richest after 100 days wins.<br><sub>Click the picture to play, on a computer. Repo: game-engine</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/prism-rust"><img src="images/prism-rust.webp" alt="The Play screen of Prism Rust: a purple mountain sunset, the line Minecraft 1.21.1, Fabric 0.16.10, a menu to pick an installation and a green Play button"></a><br><b><a href="https://github.com/gandolh/prism-rust">Prism Rust</a></b><br>A Minecraft launcher written from zero in Rust, meant for old laptops too. It installs the game, takes mods, and says in plain words why a game crashed.<br><sub>Early, no release yet</sub></td>
+</tr>
+</table>
 
 **Status:** Personal projects, most of them live and all still changing. The [front page of my domain](https://gandolh.ro/) lists what runs today and who may open it. The pictures come from each project's newest code, which can be ahead of the live copy, and the private apps show demo data in them.
-
-## The games
-
-[game-engine](https://github.com/gandolh/game-engine) is a small engine in TypeScript with four games on it. The same seed plays out the same way every time. They need a computer; a phone's screen is too small.
-
-- **[Farm Valley](https://gandolh.ro/farm-valley/):** farm against 20 computer players, or only watch. The richest after 100 days wins.
-- **[Citadel](https://gandolh.ro/citadel/):** lay roads, place houses and keep the town fed.
-- **[Hollow](https://gandolh.ro/hollow/):** a 3D village that lives for generations while you watch.
-- **[MateQuest](https://gandolh.ro/mathquest/):** math for primary school. Answer the sum and your knight lands the hit.
 
 ## Open in a browser
 
@@ -34,15 +32,25 @@ No account needed. The picture opens the app, and the name opens its code.
 
 There are also sites for other people, in Romanian: a [nail salon](https://gandolh.ro/saloon/), a [garage](https://gandolh.ro/auto-service/), a [parish](https://gandolh.ro/churchix/), and two demos, for [towing](https://gandolh.ro/tractari/) and for [event tents](https://gandolh.ro/subcort/).
 
+## The games
+
+[game-engine](https://github.com/gandolh/game-engine) is a small engine in TypeScript with four games on it. The same seed plays out the same way every time. They need a computer; a phone's screen is too small.
+
+<p align="center">
+  <a href="https://gandolh.ro/games/"><img src="images/game-engine.gif" width="100%" alt="Four games playing in a grid: pixel-art islands full of farmers, a village with a harbour seen from above, a 3D village where people walk between their houses, and a knight facing a green dragon"></a>
+</p>
+
+Farm Valley is at the top of this page. The other three:
+
+- **[Citadel](https://gandolh.ro/citadel/):** lay roads, place houses and keep the town fed.
+- **[Hollow](https://gandolh.ro/hollow/):** a 3D village that lives for generations while you watch.
+- **[MateQuest](https://gandolh.ro/mathquest/):** math for primary school. Answer the sum and your knight lands the hit.
+
 ## On your own computer
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/ImbatranimOS"><img src="images/imbatranimos.webp" alt="A desktop in a browser tab: Firefox shows a page about a community garden, and a Terminal beside it lists the files and finds Firefox among the processes"></a><br><b><a href="https://github.com/gandolh/ImbatranimOS">ImbatranimOS</a></b><br>A small Linux computer whose screen is a browser tab. It has windows, a Start menu and a real shell, and it installs Linux programs such as Firefox. The name is Romanian for &quot;we&#39;re getting old&quot;.<br><sub>Run your own with Docker</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/imbatranim-apps"><img src="images/imbatranim-apps.webp" alt="A Word document titled Community garden plan open in Docs, over a spreadsheet in Sheets, on the ImbatranimOS desktop"></a><br><b><a href="https://github.com/gandolh/imbatranim-apps">imbatranim-apps</a></b><br>Eleven apps for that desktop: Docs, Sheets, Slides, PDF and CAD, two games, a to-do list, bookmarks, a Git window and a client for web APIs.<br><sub>Install from the desktop&#39;s Marketplace</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/prism-rust"><img src="images/prism-rust.webp" alt="The Play screen of Prism Rust: a purple mountain sunset, the line Minecraft 1.21.1, Fabric 0.16.10, a menu to pick an installation and a green Play button"></a><br><b><a href="https://github.com/gandolh/prism-rust">Prism Rust</a></b><br>A Minecraft launcher written from zero in Rust, meant for old laptops too. It installs the game, takes mods, and says in plain words why a game crashed.<br><sub>Early, no release yet</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/imbatranim-apps"><img src="images/imbatranim-apps.webp" alt="A Word document titled Community garden plan open in Docs, over a spreadsheet in Sheets, on the ImbatranimOS desktop"></a><br><b><a href="https://github.com/gandolh/imbatranim-apps">imbatranim-apps</a></b><br>Eleven apps for the ImbatranimOS desktop: Docs, Sheets, Slides, PDF and CAD, two games, a to-do list, bookmarks, a Git window and a client for web APIs.<br><sub>Install from the desktop&#39;s Marketplace</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/gandolh/oriel"><img src="images/oriel.webp" alt="Oriel in dark mode: four sessions on the left, a terminal with coloured output, and four small pixel characters walking under it"></a><br><b><a href="https://github.com/gandolh/oriel">Oriel</a></b><br>Terminal sessions that keep running, in a browser tab. Each session has a pixel character that shows what it is doing.<br><sub>Early, for Linux</sub></td>
 </tr>
 </table>
@@ -58,17 +66,14 @@ There are also sites for other people, in Romanian: a [nail salon](https://gando
 <td width="50%" valign="top"><a href="https://github.com/gandolh/lantern"><img src="images/lantern.webp" alt="Lantern&#39;s suggestions: posters of invented films and series, each saying which liked title put it there"></a><br><b><a href="https://github.com/gandolh/lantern">Lantern</a></b><br>Rate what you have watched and get told what to watch next, with the reason.<br><sub>Live, needs an account</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/gandolh/almanac"><img src="images/almanac.webp" alt="Almanac&#39;s month view for December, with coloured events on most days and a list of calendars on the left"></a><br><b><a href="https://github.com/gandolh/almanac">Almanac</a></b><br>A calendar on your own server that works the way Google Calendar does.<br><sub>Live, needs an account</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/orangery"><img src="images/orangery.webp" alt="Three phone screens of Orangery: today&#39;s bottles under a potted plant, the shelf of plants, and today at night"></a><br><b><a href="https://github.com/gandolh/orangery">Orangery</a></b><br>A water tracker. Tap a box for each bottle, and a pixel-art plant grows on the days you finish all four.<br><sub>Live, needs an account</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/gandolh/Satchel"><img src="images/satchel.webp" alt="Satchel with Claude&#39;s chat at the top of the list, and an invented group chat called Weekend hike open beside it"></a><br><b><a href="https://github.com/gandolh/Satchel">Satchel</a></b><br>A small messenger for a few friends. The first chat is with Claude, and Claude Code reads the ideas you leave there.<br><sub>Live, needs an account</sub></td>
-</tr>
 </table>
 
 ## For other people
 
 <table>
 <tr>
-<td width="100%" colspan="2" valign="top"><a href="https://github.com/gandolh/presentation-sites"><img src="images/presentation-sites.webp" alt="Four home pages in a grid: a nail salon, a car garage, a towing firm and a parish, all in Romanian"></a><br><b><a href="https://github.com/gandolh/presentation-sites">presentation-sites</a></b><br>Websites for small businesses in Gorj, Romania, and Churchix, a platform for parish sites.<br><sub>Open to anyone</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/presentation-sites"><img src="images/presentation-sites.webp" alt="Four home pages in a grid: a nail salon, a car garage, a towing firm and a parish, all in Romanian"></a><br><b><a href="https://github.com/gandolh/presentation-sites">presentation-sites</a></b><br>Websites for small businesses in Gorj, Romania, and Churchix, a platform for parish sites.<br><sub>Open to anyone</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gandolh/Satchel"><img src="images/satchel.webp" alt="Satchel with Claude&#39;s chat at the top of the list, and an invented group chat called Weekend hike open beside it"></a><br><b><a href="https://github.com/gandolh/Satchel">Satchel</a></b><br>A small messenger for a few friends. The first chat is with Claude, and Claude Code reads the ideas you leave there.<br><sub>Live, needs an account</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/gandolh/newspapper"><img src="images/newspapper.webp" alt="The newspapper editor: the text of a post on the left and its slides on the right"></a><br><b><a href="https://github.com/gandolh/newspapper">newspapper</a></b><br>Write a news post for Instagram in a small markup language, see each slide as you type, and export the pictures.<br><sub>Live, needs an account</sub></td>
@@ -76,17 +81,7 @@ There are also sites for other people, in Romanian: a [nail salon](https://gando
 </tr>
 </table>
 
-## How it fits together
-
-```mermaid
-flowchart TB
-  you["You, in a browser"] --> gate["gatehouse<br/>the front page"]
-  gate --> open["Open to anyone<br/>the games, Solstice,<br/>Mercatus, the sites"]
-  gate --> apps["Behind a sign-in<br/>Atrium, Shelfmark,<br/>Lantern, Almanac,<br/>Orangery, Satchel,<br/>newspapper"]
-  apps -->|"Sign in with Ward"| ward["Ward<br/>who may open which app"]
-  bot["just-a-bot<br/>on Discord"] --> wicket["Wicket<br/>one call at a time"]
-  wicket --> llm["a language model"]
-```
+## Behind the apps
 
 Most of the apps are a Fastify server on SQLite with a React client. Three small [libraries](https://github.com/gandolh/libs) carry the parts they share: the sign-in, the light and dark theme, and push messages. These four hold the rest together:
 
@@ -103,7 +98,24 @@ Most of the apps are a Fastify server on SQLite with a React client. Three small
 
 ## How I work
 
-Every project above has a `corpus/` folder, a wiki that the model keeps. It records each decision with its reason, and work starts as a written brief. I ask the questions and approve the plan. Then a stronger model plans and reviews, a cheaper one builds most of the pieces, and a brief is done only after its review. The skills that run this are in [my-personal-skills](https://github.com/gandolh/my-personal-skills).
+Every project above has a `corpus/` folder, a wiki that the model keeps. It holds each decision with its reason, the open work and what was done. I say what I want and approve the plan. Nothing is built before my yes.
+
+```mermaid
+flowchart TB
+  ask["I ask for something"] --> orch["/orchestrate<br/>reads the project's wiki,<br/>shows where the work goes"]
+  orch -->|"a question"| answer["An answer<br/>from the wiki"]
+  orch -->|"a change"| brief["A written brief<br/>/grill-me settles<br/>what is still open"]
+  orch -->|"a change to a screen"| draw["/draw-first<br/>a brief and a drawing<br/>on the real page"]
+  brief --> plan["A plan, cut into pieces"]
+  draw -->|"I say yes"| plan
+  plan -->|"I say yes"| build["Agents build the pieces<br/>the hard ones go to<br/>a stronger model"]
+  build --> review["The checks run, then<br/>reviewers read the change"]
+  review -->|"something is wrong"| build
+  review -->|"all good"| done["Done<br/>the outcome goes into<br/>the brief and the log"]
+  done -.->|"the next session<br/>starts from there"| orch
+```
+
+The names with a slash are skills for Claude Code. They are in [my-personal-skills](https://github.com/gandolh/my-personal-skills), with the ones that do the building and the review.
 
 ## Older work
 

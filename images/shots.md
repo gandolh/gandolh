@@ -12,6 +12,7 @@ demo data comes from the seed that each repo's own `docs/images/shots.md` descri
 | Card | Shows | Different from the above |
 |---|---|---|
 | game-engine.gif | Farm Valley, Citadel, Hollow and MateQuest playing, 2×2 | Farm Valley seed `0xc0ffee`, Citadel `?cozy`, Hollow seed 42 at 1x from year 18, MateQuest `?seed=1`. 30 frames each at 4 a second, 80 colours |
+| farm-valley.gif | Pip's island, the clock and the Farmers panel | Seed `0xc0ffee` at 4x, day 0 from 12:41 PM. 1440×900 at scale 1, cut to 1040×650 at x 400, y 0. 30 frames at 5 a second. The background is the median of all frames, and a pixel differs from it only by more than 36 of 255, which keeps the water still and the file small |
 | solstice.webp | The wall W-02 in the inspector | 1440×900 |
 | design-study.gif | The front page in ten of the 19 styles | Scale 1. Bento, NeoBrutalism, Painterly Anime, Swiss, Pixel, Glassmorphism, Maximalism, Claymorphism, Skeuomorphism, Y2K; 1.5 seconds each |
 | watch.gif | The movement from the first screen of `sites/tavi` | Scale 1. Clip at x 440, y 104, 840×566, widened with the page's colour. Playwright's clock stepped by 83 ms, 48 frames at 12.5 a second |
